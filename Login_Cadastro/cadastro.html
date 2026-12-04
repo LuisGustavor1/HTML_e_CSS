@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+
+<body>
+    
+    <main class="contai">
+        <form action="cadastro.php"divmethod="post" autocomplete="on" >
+            <h1>Cadastro</h1>
+            <div class="input-box" id="Nome_Sobrenome">
+                <label for="Nome"></label>
+                <input type="text" name="Nome" id="Nome" required minlength="5" maxlength="15" placeholder="Nome">
+
+                 <label for="Sobrenome"></label>
+                <input type="text" name="Sobrenome" id="Sobrenome" placeholder="Sobrenome">
+            </div>
+            
+            <div class="input-box">
+                <label for="Email" required minlength="5" maxlength="15">Email:</label>
+                <input type="email" name="Email" id="Email" required>
+            </div>
+            <div class="input-box">
+                <label for="tel">Telefone:</label>
+                <input type="tel" name="tel" id="tel" pattern="^\(\d{2}\)\d{4,5}-\d{4}$" required placeholder="(xx)xxxx-xxxx">
+            </div>
+            <!--Estudar mais sobre RegEx-->
+            <div class="input-box">
+                <label for="Data">Data:</label>
+                <input type="date" name="Data" id="Data">
+            </div>
+            <div class="input-box">
+                <label for="Senha">Senha:</label>
+                <input type="password" name="Senha" id="Senha" required minlength="8" maxlength="20">
+            </div>
+            <div class="input-box">
+                <label for="confime_a_senha">Confime a Senha:</label>
+                <input type="password" name="confime_a_senha" id="confime_a_senha" required minlength="8" maxlength="20">
+            </div>
+            <button class="login" type="submit">Login</button>
+        </form>
+    </main>
+
+
+</body>
+
+</html>
