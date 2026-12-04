@@ -1,0 +1,48 @@
+@charset "UTF-8";
+
+
+@media screen and (min-width: 700px) and (max-width: 900px) {
+
+
+    body {
+        background-image: linear-gradient(to top, #1f683a 70%, #3ece7d);
+    }
+
+    section#login {
+        display: flex;
+        width: 90vw;
+        background-image: linear-gradient(to top, #fcdf3a, #F7F9F6);
+    }
+
+    section#login > div#imagem {
+        width: 30%;
+        height: 100%;
+    }
+
+    section#login > div#formulario {
+        flex: 1;
+    }
+}
+
+@media screen and (min-width: 901px) {
+
+    body {
+        background-image: linear-gradient(to top, #23613a, #11ff78);
+    }
+
+    section#login {
+        display: flex;
+        flex-direction: row-reverse;
+        width: 950px;
+        background-image: linear-gradient(to top, #fcdf3a, #F7F9F6);
+    }
+
+    section#login > div#imagem {
+        width: 50%;
+        height: 100%;
+    }
+
+    section#login > div#formulario {
+        flex: 1;
+    }
+}
