@@ -86,43 +86,17 @@ img {
    NAV
    ========================================================== */
 .nav {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  padding: 1rem 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
   background: var(--bg-dark);
 }
 
-/* Conteúdo do menu desktop */
-.nav__menu {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  gap: 1rem;
-}
-
-.nav__sections,
-.nav__social {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-
-/* Botão mobile escondido no computador */
-.nav__toggle {
-  display: none;
-}
-
-/* Links */
 .nav__link {
-  padding: 0.6rem 1rem;
+  min-width: 150px;
+  padding: 0.6rem 1.2rem;
   border-radius: 10px;
   background: var(--accent);
   color: var(--text-primary);
@@ -136,10 +110,6 @@ img {
 .nav__link:focus-visible {
   transform: translateY(-3px);
   background: var(--accent-hover);
-}
-
-.section {
-  scroll-margin-top: 6rem;
 }
 
 /* ==========================================================

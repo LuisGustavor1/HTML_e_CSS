@@ -11,12 +11,9 @@
     <link
         href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Montenegrin+Gothic+One&display=swap"
         rel="stylesheet">
-    <!--CSS principal-->
     <link rel="stylesheet" href="css/style.css">
-    <!--CSS do carrossel -->
+    <!-- 1) CSS do carrossel -->
     <link rel="stylesheet" href="css/carousel.css">
-    <!--CSS responsive-->
-    <link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
@@ -30,43 +27,21 @@
             width="300" height="300">
     </header>
 
-    <nav class="nav" aria-label="Navegação principal">
-
-        <!-- Botão compacto para celulares -->
-        <button class="nav__toggle" type="button" aria-label="Abrir menu" aria-expanded="false"
-            aria-controls="nav-menu">
-            <span aria-hidden="true">...</span>
-        </button>
-
-        <!-- Conteúdo do menu -->
-        <div class="nav__menu" id="nav-menu">
-
-            <div class="nav__sections">
-                <a class="nav__link" href="#sobre">Sobre mim</a>
-                <a class="nav__link" href="#tecnologias">Tecnologias e conhecimentos</a>
-                <a class="nav__link" href="#objetivos">Objetivos</a>
-                <a class="nav__link" href="#projetos">Projetos</a>
-            </div>
-
-            <div class="nav__social">
-                <a class="nav__link" href="https://github.com/LuisGustavor1" target="_blank"
-                    rel="noopener noreferrer">GitHub</a>
-
-                <a class="nav__link" href="https://www.linkedin.com/in/luiz-gustavo-3552353ba/" target="_blank"
-                    rel="noopener noreferrer">LinkedIn</a>
-            </div>
-
-        </div>
+    <nav class="nav" aria-label="Meus perfis">
+        <a class="nav__link" href="https://github.com/LuisGustavor1" target="_blank"
+            rel="noopener noreferrer">GitHub</a>
+        <a class="nav__link" href="https://www.linkedin.com/in/luiz-gustavo-3552353ba/" target="_blank"
+            rel="noopener noreferrer">LinkedIn</a>
     </nav>
 
     <main class="main">
-        <section class="section" id="sobre">
+        <section class="section">
             <h2>Sobre mim</h2>
             <p class="about">Estudante de Ciência da Computação, em busca da primeira oportunidade na área de TI.
                 Interesse em desenvolvimento de software, aprendizado contínuo e experiência prática.</p>
         </section>
 
-        <section class="section" id="tecnologias">
+        <section class="section">
             <h2>Tecnologias e conhecimentos</h2>
             <!--
         COMO USAR:
@@ -76,17 +51,23 @@
     -->
             <div class="carousel" data-speed="60" data-direction="right" aria-label="Galeria de imagens">
                 <div class="carousel__track">
-                    <div class="card"><img src="img/html-5-svgrepo-com.svg" alt="HTML" draggable="false"></div>
-                    <div class="card"><img src="img/css-svgrepo-com.svg" alt="CSS" draggable="false"></div>
-                    <div class="card"><img src="img/js-svgrepo-com.svg" alt="JavaScript" draggable="false"></div>
-                    <div class="card"><img src="img/python-svgrepo-com.svg" alt="Python" draggable="false"></div>
-                    <div class="card"><img src="img/mysql-svgrepo-com.svg" alt="MySQL" draggable="false"></div>
-                    <div class="card"><img src="img/github-svgrepo-com.svg" alt="GitHub" draggable="false"></div>
+                    <div class="card"><img src="img/html-5-svgrepo-com.svg" alt="HTML"
+                            draggable="false"></div>
+                    <div class="card"><img src="img/css-svgrepo-com.svg" alt="CSS"
+                            draggable="false"></div>
+                    <div class="card"><img src="img/js-svgrepo-com.svg" alt="JavaScript"
+                            draggable="false"></div>
+                    <div class="card"><img src="img/python-svgrepo-com.svg" alt="Python"
+                            draggable="false"></div>
+                    <div class="card"><img src="img/mysql-svgrepo-com.svg" alt="MySQL"
+                            draggable="false"></div>
+                    <div class="card"><img src="img/github-svgrepo-com.svg" alt="GitHub"
+                            draggable="false"></div>
                 </div>
             </div>
         </section>
 
-        <section class="section" id="objetivos">
+        <section class="section">
             <h2>Objetivos</h2>
             <ul class="goals">
                 <li>Aprimorar minhas habilidades em programação.</li>
@@ -123,7 +104,6 @@
     </footer>
 
     <script src="js/carousel.js"></script>
-    <script src="js/menu.js"></script>
 </body>
 
 </html>
