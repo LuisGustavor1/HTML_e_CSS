@@ -1,0 +1,60 @@
+/* =========================================================
+   CARROSSEL INFINITO - carousel.css
+   Para mudar o visual, altere só as variáveis (--) abaixo.
+   ========================================================= */
+
+.carousel {
+    /* ---- VARIÁVEIS: edite aqui ---- */
+    --card-width: 10rem;       /* largura de cada card */
+    --card-height: 10rem;      /* altura de cada card */
+    --gap: 3rem;               /* espaço entre os cards */
+    /*--card-radius: 0.75rem;    /* arredondamento dos cantos */
+    /*--card-color: cornflowerblue;  cor de fundo (aparece enquanto a imagem carrega) */
+
+    width: 100%;
+    overflow: hidden;          /* esconde o que sai da caixa (substitui a barra de rolagem) */
+    cursor: grab;              /* mãozinha: avisa que dá para arrastar */
+    touch-action: pan-y;       /* no celular: arrastar de lado = carrossel, de cima p/ baixo = rolar a página */
+    user-select: none;         /* evita selecionar texto/imagem ao arrastar */
+    -webkit-user-select: none;
+}
+
+/* O JavaScript adiciona esta classe enquanto você arrasta */
+.carousel.is-dragging {
+    cursor: grabbing;
+}
+
+/* A "esteira" que se move. O JavaScript muda o transform dela. */
+.carousel__track {
+    display: flex;
+    width: max-content;        /* a esteira tem o tamanho de todos os cards juntos */
+    will-change: transform;    /* avisa o navegador que vai animar: deixa mais suave/leve */
+}
+
+/* Grupo de cards (o JavaScript cria cópias dele para o loop infinito) */
+.carousel__group {
+    display: flex;
+    gap: var(--gap);
+    padding-right: var(--gap); /* espaço no fim do grupo: mantém o intervalo igual entre grupos (sem "pulo") */
+    flex-shrink: 0;            /* impede o grupo de encolher */
+}
+
+.card {
+    flex: 0 0 var(--card-width); /* tamanho fixo: não cresce nem encolhe */
+    height: var(--card-height);
+    border-radius: var(--card-radius);
+    background: var(--card-color);
+    overflow: hidden;          /* corta a imagem nos cantos arredondados */
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         /* a imagem preenche o card sem ficar esticada */
+    -webkit-user-drag: none;   /* bloqueia o "arrastar imagem" nativo do navegador */
+}
+
+.carousel {
+    margin: 100px auto;  
+}
